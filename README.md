@@ -1,5 +1,12 @@
-## Next.js App Router Course - Starter
+## Next.js Dashboard App
 
-This is the starter template for the Next.js App Router Course. It contains the starting code for the dashboard application.
+### Login info
+to test the app. use the credentials below:
+
+Email: user@nextmail.com
+Password: 123456
+
+
+
 
 For more information, see the [course curriculum](https://nextjs.org/learn) on the Next.js Website.
